@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "name": "Royal Palace Hall",
+        "city": "Lahore",
+        "capacity": 500,
+        "price": 150000
+    },
+    {
+        "id": 2,
+        "name": "Grand Marquee",
+        "city": "Karachi",
+        "capacity": 800,
+        "price": 250000
+    },
+    {
+        "id": 3,
+        "name": "Pearl Banquet",
+        "city": "Islamabad",
+        "capacity": 300,
+        "price": 100000
+    }
+]
